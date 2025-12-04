@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voyager Freightway Inc.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Voyager Freightway Inc.</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Your Trusted Cross-Border Trucking Partner</h2>
+    <p>Reliable freight solutions across Canada and the United States, backed by industry-leading safety, service, and performance.</p>
+    <a class="btn" href="contact.html">Get a Quote</a>
+</section>
+
+<section class="section">
+    <h3>Why Choose Voyager?</h3>
+    <div class="features">
+        <div class="box">✔ Cross-Border Experts</div>
+        <div class="box">✔ 24/7 Dispatch Support</div>
+        <div class="box">✔ Modern Fleet & Professional Drivers</div>
+        <div class="box">✔ Trucking & Warehousing Solutions</div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Voyager Freightway Inc. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
